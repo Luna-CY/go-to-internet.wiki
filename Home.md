@@ -1,4 +1,4 @@
 - [安装](https://github.com/Luna-CY/go-to-internet/wiki/%E5%AE%89%E8%A3%85)
 - [申请证书](https://github.com/Luna-CY/go-to-internet/wiki/%E7%94%B3%E8%AF%B7%E8%AF%81%E4%B9%A6)
-- [配置用户]()
+- [配置用户](https://github.com/Luna-CY/go-to-internet/wiki/%E9%85%8D%E7%BD%AE%E7%94%A8%E6%88%B7)
 - [启动服务]()
